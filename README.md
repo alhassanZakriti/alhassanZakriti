@@ -11,9 +11,11 @@
 
 | Project | What it is | Stack | Live |
 |---|---|---|---|
+| [Trasart](https://github.com/alhassanZakriti/trasart) | My portfolio and creative brand: UI/UX, branding, web and motion | HTML | [trasart.ink](https://trasart.ink/) |
+| [Riffony](https://github.com/alhassanZakriti/riffony) | Train your musical reflexes | TypeScript | [riffony.vercel.app](https://riffony.vercel.app) |
+| Tabla Manager *(private code)* | Restaurant booking and management app: bookings, client management, CMI payments, maps, TripAdvisor | React, Next.js, Refine, Django | [manager.tabla.ma](https://manager.tabla.ma) |
 | [Modual](https://github.com/alhassanZakriti/modual-tech) | Platform with accounts, projects, file uploads and voice or text briefs, in Arabic (RTL) and English | Next.js, TypeScript | [modual-tech.vercel.app](https://modual-tech.vercel.app) |
 | [DOED](https://github.com/alhassanZakriti/doed) | Brand and website for a Dutch–Moroccan IT company, with language switch and dark mode | Next.js, TypeScript | [doed-kohl.vercel.app](https://doed-kohl.vercel.app) |
-| [Riffony](https://github.com/alhassanZakriti/riffony) | Train your musical reflexes | TypeScript | [riffony.vercel.app](https://riffony.vercel.app) |
 | [Expium](https://github.com/alhassanZakriti/MiniProjet-Expium) | University mini project | Spring Boot, TypeScript | |
 | [Uranus (PFE)](https://github.com/alhassanZakriti/PFE_uranus) | Final-year project | JavaScript | |
 
