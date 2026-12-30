@@ -21,9 +21,9 @@
 
 ## Tech
 
-**Front end:** TypeScript · React · Next.js · Refine · Tailwind CSS · JavaScript · HTML · CSS
-**Back end:** Python · Django · Java · Spring Boot · Express.js · PostgreSQL · MongoDB
-**Design:** Figma · Adobe Creative Cloud · motion graphics · branding
+- **Front end:** TypeScript · React · Next.js · Refine · Tailwind CSS · JavaScript · HTML · CSS
+- **Back end:** Python · Django · Java · Spring Boot · Express.js · PostgreSQL · MongoDB
+- **Design:** Figma · Adobe Creative Cloud · motion graphics · branding
 
 ## Contact
 
