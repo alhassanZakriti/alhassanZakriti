@@ -1,49 +1,28 @@
-# ✨ About Me:
+# Hi, I'm Al Hassan 👋
 
-👋 Hi, I'm Al Hassan Zakriti
+**Software engineer (React · Next.js · TypeScript)** based in Tangier, Morocco. I design interfaces and build them, front end first, with back ends in Django, Spring Boot and Next.js when the project needs one.
 
-🎓 Mathematics and Computer Science Engineering Graduate 
-💻 Full-Stack Web Developer passionate about building scalable and efficient applications  
+- 🍽️ Software engineer at **Scale Valley**, the company behind **Tabla**, a restaurant booking and management platform. I laid the foundation of its React, Next.js and Refine front end, and built the booking flows and the front-end side of payments (CMI), maps, TripAdvisor and email. *(Tabla's code is private.)*
+- 🎓 State Engineering Degree in Mathematics and Computer Science, FST Mohammedia (2025)
+- 🎨 Also a UI/UX and motion designer: Figma and Adobe Creative Cloud
+- 🌍 Open to full-time roles in Morocco, remote, or abroad
 
-🚀 Skilled in:  
-  • React.js  
-  • Next.js  
-  • TypeScript  
-  • Node.js  
-  • Express.js  
-  • Tailwind CSS  
-  
-🌟 Always learning and exploring new technologies in web development  
+## Selected projects
 
-📚 Focused on delivering high-quality, user-friendly web solutions  
+| Project | What it is | Stack | Live |
+|---|---|---|---|
+| [Modual](https://github.com/alhassanZakriti/modual-tech) | Platform with accounts, projects, file uploads and voice or text briefs, in Arabic (RTL) and English | Next.js, TypeScript | [modual-tech.vercel.app](https://modual-tech.vercel.app) |
+| [DOED](https://github.com/alhassanZakriti/doed) | Brand and website for a Dutch–Moroccan IT company, with language switch and dark mode | Next.js, TypeScript | [doed-kohl.vercel.app](https://doed-kohl.vercel.app) |
+| [Riffony](https://github.com/alhassanZakriti/riffony) | Train your musical reflexes | TypeScript | [riffony.vercel.app](https://riffony.vercel.app) |
+| [Expium](https://github.com/alhassanZakriti/MiniProjet-Expium) | University mini project | Spring Boot, TypeScript | |
+| [Uranus (PFE)](https://github.com/alhassanZakriti/PFE_uranus) | Final-year project | JavaScript | |
 
-🔗 Open to collaborations and innovative projects in web development  
+## Tech
 
-📧 Let's connect and create something amazing together!  
+**Front end:** TypeScript · React · Next.js · Refine · Tailwind CSS · JavaScript · HTML · CSS
+**Back end:** Python · Django · Java · Spring Boot · Express.js · PostgreSQL · MongoDB
+**Design:** Figma · Adobe Creative Cloud · motion graphics · branding
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/alhassan-zakriti)  
-[![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?logo=github&logoColor=white)](https://github.com/alhassanZakriti)  
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/zegrinius)  
+## Contact
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)  
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)  
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)  
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)  
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)  
-![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)  
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=alhassanZakriti&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=alhassanZakriti&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=alhassanZakriti&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=alhassanZakriti&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
----
-[![](https://visitcount.itsvg.in/api?id=alhassanZakriti&icon=5&color=6)](https://visitcount.itsvg.in)
-
- Proudly created with GPRM ( https://gprm.itsvg.in )
+[LinkedIn](https://www.linkedin.com/in/alhassan-zakriti) · [Portfolio](https://trasart.ink/) · zakriti.alhassan1@gmail.com
