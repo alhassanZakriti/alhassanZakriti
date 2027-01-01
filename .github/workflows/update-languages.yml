@@ -1,0 +1,147 @@
+"""Rebuild the Languages section of the profile README from your public repos.
+
+It reads every public repo you own through the GitHub API, adds up the
+languages GitHub detects in each one, and rewrites the text between
+<!--LANGUAGES:START--> and <!--LANGUAGES:END--> in README.md.
+Everything outside those two markers is left exactly as it is.
+"""
+import json
+import os
+import re
+import sys
+import urllib.request
+
+USER = os.environ.get("GITHUB_USER", "alhassanZakriti")
+README = os.environ.get("README_PATH", "README.md")
+
+# ---- Settings you can edit -------------------------------------------------
+
+# A language counts for a repo only if it is at least this share of its code.
+MIN_SHARE = 0.02
+
+# Repos to leave out (this profile repo is left out automatically).
+SKIP_REPOS = set()
+
+# Languages to leave out (build scripts and config, not real project code).
+IGNORE_LANGUAGES = {"Batchfile", "PowerShell", "Makefile", "Procfile", "Dockerfile", "Shell"}
+
+# Nicer names for repos in the table.
+DISPLAY_NAMES = {
+    "modual-tech": "Modual",
+    "MiniProjet-Expium": "Expium",
+    "PFE_uranus": "Uranus (PFE)",
+    "NeuronMap": "Neuron Map",
+    "riffony": "Riffony",
+    "trasart": "Trasart",
+    "doed": "DOED",
+    "sosolobi": "SosoLobi",
+    "zegrinius.portfolio": "Zegrinius portfolio",
+}
+
+# Work that GitHub can't see (private code, or code not in the repo).
+# These are added to the table and the icons as they are written here.
+EXTRA = {
+    "TypeScript": ["Tabla's front end (private)"],
+    "Java": ["Expium's back end (Spring Boot)"],
+}
+
+# GitHub language name -> skillicons.dev id. A language missing here still
+# shows in the table, just without an icon.
+ICONS = {
+    "TypeScript": "ts", "JavaScript": "js", "Python": "py", "Java": "java",
+    "Rust": "rust", "HTML": "html", "CSS": "css", "SCSS": "sass", "Sass": "sass",
+    "Less": "less", "Go": "go", "C": "c", "C++": "cpp", "C#": "cs", "PHP": "php",
+    "Kotlin": "kotlin", "Swift": "swift", "Dart": "dart", "Ruby": "ruby",
+    "Vue": "vue", "Svelte": "svelte", "Astro": "astro", "Lua": "lua", "R": "r",
+    "Scala": "scala", "Haskell": "haskell", "Elixir": "elixir",
+    "Solidity": "solidity", "Shell": "bash", "Dockerfile": "docker",
+    "PowerShell": "powershell", "Zig": "zig", "OCaml": "ocaml",
+}
+
+MAX_REPOS_PER_LANGUAGE = 6
+
+# ---- Nothing below needs editing ---------------------------------------------
+
+START, END = "<!--LANGUAGES:START-->", "<!--LANGUAGES:END-->"
+
+
+def api(path):
+    req = urllib.request.Request("https://api.github.com" + path)
+    req.add_header("Accept", "application/vnd.github+json")
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        req.add_header("Authorization", "Bearer " + token)
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return json.load(resp)
+
+
+def fetch():
+    """Return {repo_name: {language: bytes}} for the user's public, non-fork repos."""
+    repos, page = [], 1
+    while True:
+        batch = api(f"/users/{USER}/repos?type=owner&per_page=100&page={page}")
+        repos += batch
+        if len(batch) < 100:
+            break
+        page += 1
+    data = {}
+    for r in repos:
+        name = r["name"]
+        if r.get("fork") or r.get("private") or name.lower() == USER.lower() or name in SKIP_REPOS:
+            continue
+        data[name] = api(f"/repos/{USER}/{name}/languages")
+    return data
+
+
+def build(data):
+    totals, used_in = {}, {}
+    for repo, langs in data.items():
+        size = sum(langs.values()) or 1
+        for lang, n in langs.items():
+            if lang in IGNORE_LANGUAGES or n / size < MIN_SHARE:
+                continue
+            totals[lang] = totals.get(lang, 0) + n
+            used_in.setdefault(lang, []).append((n, repo))
+    for lang in EXTRA:
+        totals.setdefault(lang, 0)
+    order = sorted(totals, key=lambda l: (-totals[l], l))
+
+    icons = []
+    for lang in order:
+        i = ICONS.get(lang)
+        if i and i not in icons:
+            icons.append(i)
+
+    lines = [START, "<!-- This part updates itself from your repos. Edit scripts/update_languages.py, not this text. -->", ""]
+    if icons:
+        alt = ", ".join(order)
+        lines += ["<p>", f'  <img src="https://skillicons.dev/icons?i={",".join(icons)}&perline=10" alt="{alt}" />', "</p>", ""]
+    lines += ["| Language | Where I've used it |", "|---|---|"]
+    for lang in order:
+        repos = [r for _, r in sorted(used_in.get(lang, []), reverse=True)]
+        shown = [f"[{DISPLAY_NAMES.get(r, r)}](https://github.com/{USER}/{r})" for r in repos[:MAX_REPOS_PER_LANGUAGE]]
+        if len(repos) > MAX_REPOS_PER_LANGUAGE:
+            shown.append(f"and {len(repos) - MAX_REPOS_PER_LANGUAGE} more")
+        cells = EXTRA.get(lang, []) + shown
+        lines.append(f"| **{lang}** | {', '.join(cells)} |")
+    lines += ["", END]
+    return "\n".join(lines)
+
+
+def main():
+    with open(README, encoding="utf-8") as f:
+        text = f.read()
+    if START not in text or END not in text:
+        sys.exit(f"README needs the {START} and {END} markers.")
+    section = build(fetch())
+    new = re.sub(re.escape(START) + r".*?" + re.escape(END), lambda m: section, text, flags=re.S)
+    if new != text:
+        with open(README, "w", encoding="utf-8") as f:
+            f.write(new)
+        print("Languages section updated.")
+    else:
+        print("No change.")
+
+
+if __name__ == "__main__":
+    main()
