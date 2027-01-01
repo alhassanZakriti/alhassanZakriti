@@ -39,17 +39,43 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alhassanZakriti&layout=compact&langs_count=8&hide_border=true" alt="Most used languages across my public repositories" />
 </p>
 
-## Tech
+## Tech stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,threejs,vite&perline=8" alt="React, Next.js, Tailwind CSS, Redux, Three.js, Vite" /><br/>
-  <img src="https://skillicons.dev/icons?i=django,spring,nodejs,express,postgres,mongodb,mysql,prisma&perline=8" alt="Django, Spring Boot, Node.js, Express, PostgreSQL, MongoDB, MySQL, Prisma" /><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,vercel,figma,ps,ai,ae,pr&perline=8" alt="Git, GitHub, Vercel, Figma, Photoshop, Illustrator, After Effects, Premiere Pro" />
-</p>
+### Frontend
 
-- **Front end:** TypeScript · React · Next.js · Refine · Tailwind CSS · Redux · Zustand · Framer Motion · Three.js
-- **Back end:** Python · Django · Django REST Framework · Java · Spring Boot · Express.js · Prisma · PostgreSQL · MongoDB · MySQL
-- **Design:** Figma · Adobe Creative Cloud · motion graphics · branding
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,sass,tailwind,redux,threejs,vite" alt="React, Next.js, Refine, TypeScript, JavaScript, HTML, CSS, SCSS, Tailwind CSS, Redux, Zustand, Framer Motion, Three.js, Vite" />
+
+`React` · `Next.js` · `Refine` · `TypeScript` · `JavaScript` · `HTML` · `CSS` · `SCSS` · `Tailwind CSS` · `Redux` · `Zustand` · `Framer Motion` · `Three.js` · `Vite`
+
+### Backend
+
+<img src="https://skillicons.dev/icons?i=py,django,java,spring,nodejs,express,prisma" alt="Python, Django, Django REST Framework, Java, Spring Boot, Spring Security, Node.js, Express.js, Prisma, NextAuth, REST APIs" />
+
+`Python` · `Django` · `Django REST Framework` · `Java` · `Spring Boot` · `Spring Security` · `Node.js` · `Express.js` · `Prisma` · `NextAuth` · `REST APIs`
+
+### Mobile & Desktop
+
+<img src="https://skillicons.dev/icons?i=react,rust" alt="React Native, Expo, Rust, egui" />
+
+`React Native` · `Expo` · `Rust` · `egui (native desktop apps)`
+
+### Databases
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql" alt="PostgreSQL, MongoDB, MySQL, SQL, Neon" />
+
+`PostgreSQL` · `MongoDB` · `MySQL` · `SQL` · `Neon`
+
+### DevOps & Tools
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,vercel" alt="Docker, Docker Compose, Git, GitHub, Vercel, Vitest, Pytest, ESLint" />
+
+`Docker` · `Docker Compose` · `Git` · `GitHub` · `Vercel` · `Vitest` · `Pytest` · `ESLint`
+
+### Design
+
+<img src="https://skillicons.dev/icons?i=figma,ps,ai,ae,pr" alt="Figma, Photoshop, Illustrator, After Effects, Premiere Pro, UI/UX, Motion graphics, Branding" />
+
+`Figma` · `Photoshop` · `Illustrator` · `After Effects` · `Premiere Pro` · `UI/UX` · `Motion graphics` · `Branding`
 
 ## Selected projects
 
